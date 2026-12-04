@@ -18,16 +18,14 @@ The synthetic two-moons dataset consists of two interleaving semicircles. Its no
 | Random seed | 0 |
 
 <p align="center">
-  <img src=<img width="598" height="455" alt="two_moons" src="https://github.com/user-attachments/assets/5b7ea720-c92a-46c1-880a-795efd5ca229" />
- alt="Two-moons training dataset" width="550">
+  <img src="two_moons.png" alt="Two-moons training dataset" width="550">
 </p>
 
 ## 1. Logistic regression vs. linear SVM
 
 Both models are trained on the training data using scikit-learn. I implement a prediction function directly from the model weights and intercept, using the sign of the linear decision score. I also calculate accuracy using the sign of the geometric margin.
 
-![Logistic regression and linear SVM on training and test data](<img width="1238" height="1036" alt="linear_classifiers" src="https://github.com/user-attachments/assets/e6f20dcb-7957-4831-abf9-547ed5a6aacf" />
-)
+![Logistic regression and linear SVM on training and test data](assets/linear_classifiers.png)
 
 The plots show predicted class labels and the fitted linear decision boundaries.
 
@@ -71,8 +69,7 @@ $$
 
 With the penalty parameter fixed at $C=200$, I compare six gamma values: 0.2, 0.5, 1, 2, 5 and 10.
 
-![Gaussian kernel SVM decision boundaries for six gamma values](<img width="1176" height="1421" alt="gamma_comparison" src="https://github.com/user-attachments/assets/cab5c6a9-1205-4390-a776-2165a83c9f14" />
-)
+![Gaussian kernel SVM decision boundaries for six gamma values](gamma_comparison.png)
 
 - **Small gamma:** broader influence of individual observations and smoother decision boundaries.
 - **Large gamma:** more localized influence and more flexible decision boundaries, with a greater risk of overfitting.
@@ -83,8 +80,7 @@ In these plots, the solid red line represents the decision boundary, dashed line
 
 The SVM penalty parameter $C$ controls the trade-off between margin size and violations of the margin constraints. With gamma fixed at 0.5, the notebook uses an interactive slider to explore values of $C$ from 1 to 50.
 
-![Soft-margin SVM with C equal to 1, 10, 25 and 50](<img width="1384" height="1154" alt="soft_margin" src="https://github.com/user-attachments/assets/649e2074-42c1-49b3-b2c3-40ca19464679" />
-)
+![Soft-margin SVM with C equal to 1, 10, 25 and 50](soft_margin.png)
 
 A smaller $C$ permits more margin violations, while a larger $C$ places a higher penalty on them. Increasing $C$ can lead to a more complex fitted boundary; the best value should be selected using validation data rather than visual inspection alone.
 
