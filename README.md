@@ -1,8 +1,8 @@
-# Classification and Kernel Methods
+# Can a classifier follow a curve?
 
-**How does a nonlinear kernel help a classifier learn patterns that a straight decision boundary cannot capture?**
+I gave logistic regression and a linear support vector machine two interlocking crescent shapes to separate. Both models have to draw a straight line. A Gaussian kernel lets the boundary bend around each crescent.
 
-This project explores binary classification on the two-moons dataset, comparing logistic regression and support vector machines (SVMs). Beyond fitting models, I investigate the mathematical formulation of SVMs, reconstruct model weights from dual coefficients, and visualize how kernel and regularization parameters change decision boundaries.
+The plots below show when that flexibility helps and when the boundary starts to follow individual points too closely.
 
 ## Dataset
 
