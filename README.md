@@ -14,6 +14,23 @@ I kept gamma at 0.5 and changed C. With a higher C, the model gives more weight 
 
 ![Four settings of the SVM penalty](soft_margin.png)
 
-[Open the notebook](Classification_and_kernel_methods.ipynb) in Jupyter with NumPy, scikit-learn, Matplotlib and ipywidgets. It generates the data with `make_moons`. You can skip the JSON metadata repair cell.
+[Open the notebook](Classification_and_kernel_methods.ipynb) in Jupyter with NumPy, scikit-learn, Matplotlib and ipywidgets. It generates the data with `make_moons`.
 
 The first two figures come from the notebook outputs. The last one uses four settings from the interactive plot.
+
+## Why this approach?
+
+I started with two linear models to see which points a straight line misses. I verified both accuracy calculations against the fitted estimators and reconstructed the SVM weights and intercept from the support vectors.
+
+## Run the notebook
+
+Use Python 3.12 in a fresh virtual environment.
+
+```sh
+git clone https://github.com/aknurrk/Classification-and-Kernel-Methods.git
+cd Classification-and-Kernel-Methods
+python -m pip install jupyterlab numpy matplotlib scikit-learn ipywidgets
+python -m jupyterlab "Classification_and_kernel_methods.ipynb"
+```
+
+Run all cells in sequence. The first comparison should print test accuracy of 0.85 for both classifiers. The later plots fit the 20 displayed points to illustrate how gamma and C change the curves. Use separate validation data to select either parameter.
