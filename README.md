@@ -1,6 +1,6 @@
 # Classifying two half-moons
 
-I trained two models on 100 points and tested them on another 20. Logistic regression and a linear support vector machine each got **17 of 20** right. Both drew a straight line between the groups.
+I trained two models on 100 points and tested them on another 20. Logistic regression and a linear support vector machine each got 17 of 20 right. Both drew a straight line between the groups.
 
 ![Linear classifiers on the training and test sets](linear_classifiers.png)
 
